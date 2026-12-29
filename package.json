@@ -1,0 +1,9 @@
+{
+  "name": "the-stalked",
+  "version": "0.1.0",
+  "description": "Multiplayer VR hide-and-seek horror for WebXR headsets",
+  "type": "module",
+  "scripts": { "start": "node server.js", "test": "node test/smoke.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "selfsigned": "2.4.1", "three": "0.170.0", "ws": "^8.18.0" }
+}
